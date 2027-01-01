@@ -1,6 +1,6 @@
 Machine Learning, Algorithms & Systems Practice
 
-A personal archive of machine learning notebooks, data exploration experiments, Python utility/OOP scripts, data structures & algorithms practice, introductory Java files, and a CodeCrafters HTTP server project.
+A personal archive of machine learning notebooks, data exploration experiments, Python utility/OOP scripts, data structures & algorithms practice.
 
 Repository Contents
 
